@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#121212">
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Player X's Turn"
+        android:textSize="22sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="24dp" />
+
+    <GridLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:columnCount="3"
+        android:rowCount="3">
+
+        <Button android:id="@+id/button0" style="@style/TicButton" />
+        <Button android:id="@+id/button1" style="@style/TicButton" />
+        <Button android:id="@+id/button2" style="@style/TicButton" />
+        <Button android:id="@+id/button3" style="@style/TicButton" />
+        <Button android:id="@+id/button4" style="@style/TicButton" />
+        <Button android:id="@+id/button5" style="@style/TicButton" />
+        <Button android:id="@+id/button6" style="@style/TicButton" />
+        <Button android:id="@+id/button7" style="@style/TicButton" />
+        <Button android:id="@+id/button8" style="@style/TicButton" />
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reset Game"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#03DAC5"
+        android:layout_marginTop="24dp" />
+
+</LinearLayout>

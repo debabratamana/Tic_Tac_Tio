@@ -1,0 +1,10 @@
+<resources>
+    <style name="TicButton">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">100dp</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:backgroundTint">#1F1B24</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>
